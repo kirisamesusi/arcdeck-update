@@ -1,0 +1,60 @@
+{
+  "keyId": "primary-2026",
+  "payload": {
+    "expires": "2027-12-09T05:09:00Z",
+    "firmware": {
+      "curva-zero": [
+        {
+          "version": "0.2.0",
+          "recommended": true,
+          "path": "firmware/curva-zero/0.2.0/arcdeck-curva-zero-v1-0.2.0.uf2",
+          "bytes": 174080,
+          "sha256": "94b6b81b3d4359acf74f73b0071a36429742cc59026d84aa7945f690352f634c",
+          "md5": "ba09470fb641b50b802065a624388027",
+          "minStudioVersion": "0.1.0-alpha.13",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.0",
+          "changelog": [
+            "ITO 稳星算法与 300Hz 实时推流、65535 独立禁用区及 A 区触摸延迟"
+          ]
+        }
+      ],
+      "prime-keys": [
+        {
+          "version": "0.2.0",
+          "recommended": true,
+          "path": "firmware/prime-keys/0.2.0/arcdeck-prime-keys-v1-0.2.0.uf2",
+          "bytes": 122880,
+          "sha256": "8340bc07c0e8901537d2c99f6e37fc00690dfae687eb8f0d766e4c98b7cf03fc",
+          "md5": "1064cb312f0267c3fc4b3a83ad31aecc",
+          "minStudioVersion": "0.1.0-alpha.13",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.0",
+          "changelog": [
+            "Prime 按键板低延迟固件基线"
+          ]
+        }
+      ]
+    },
+    "schema": 1,
+    "seq": 1,
+    "studio": {
+      "latest": "0.1.0-alpha.13",
+      "releases": [
+        {
+          "version": "0.1.0-alpha.13",
+          "path": "studio/0.1.0-alpha.13/ArcDeckStudio-win64-0.1.0-alpha.13.zip",
+          "bytes": 5917746,
+          "sha256": "9315ce8946f0f1b82ab12b427ed0be7ff5d7e42e87c3191c151442ce50ebe999",
+          "md5": "b876c3840a2ecf746793715ef9a6bce0",
+          "forced": false,
+          "changelog": [
+            "新增在线固件自动更新（免手动拖 UF2）与上位机原子自更新",
+            "双源容灾（update.baka.moe + GitHub）与 Ed25519 离线签名校验"
+          ]
+        }
+      ]
+    }
+  },
+  "sig": "+B8F3AMgfp30VQS/y9mxZMyxhhu19E2jWpjtADAlUcM746pkPrEKjMf+MecXnsKas8ctW8AyI1iNQ16unXsGDA=="
+}
