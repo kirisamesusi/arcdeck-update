@@ -1,19 +1,19 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-09T05:09:00Z",
+    "expires": "2027-12-11T12:44:09Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.0",
+          "version": "0.2.1",
           "recommended": true,
-          "path": "firmware/curva-zero/0.2.0/arcdeck-curva-zero-v1-0.2.0.uf2",
+          "path": "firmware/curva-zero/0.2.1/arcdeck-curva-zero-v1-0.2.1.uf2",
           "bytes": 174080,
-          "sha256": "94b6b81b3d4359acf74f73b0071a36429742cc59026d84aa7945f690352f634c",
-          "md5": "ba09470fb641b50b802065a624388027",
-          "minStudioVersion": "0.1.0-alpha.13",
+          "sha256": "b566e0010db27c419756972612e9c17fd76805768e36c4be2a3146ce840b71c6",
+          "md5": "4da3ae6e7d6b7b80c2bbb2dfac9df7c5",
+          "minStudioVersion": "0.1.0-alpha.14",
           "minProtocol": 1,
-          "minDowngradeVersion": "0.2.0",
+          "minDowngradeVersion": "0.2.1",
           "changelog": [
             "ITO 稳星算法与 300Hz 实时推流、65535 独立禁用区及 A 区触摸延迟"
           ]
@@ -21,15 +21,15 @@
       ],
       "prime-keys": [
         {
-          "version": "0.2.0",
+          "version": "0.2.1",
           "recommended": true,
-          "path": "firmware/prime-keys/0.2.0/arcdeck-prime-keys-v1-0.2.0.uf2",
+          "path": "firmware/prime-keys/0.2.1/arcdeck-prime-keys-v1-0.2.1.uf2",
           "bytes": 122880,
-          "sha256": "8340bc07c0e8901537d2c99f6e37fc00690dfae687eb8f0d766e4c98b7cf03fc",
-          "md5": "1064cb312f0267c3fc4b3a83ad31aecc",
-          "minStudioVersion": "0.1.0-alpha.13",
+          "sha256": "4c2c40bace946887ff376870be367090f0d6f9d94441031dc756a4552a3f11d1",
+          "md5": "81c6949adad2b398995cd8a5779da904",
+          "minStudioVersion": "0.1.0-alpha.14",
           "minProtocol": 1,
-          "minDowngradeVersion": "0.2.0",
+          "minDowngradeVersion": "0.2.1",
           "changelog": [
             "Prime 按键板低延迟固件基线"
           ]
@@ -37,24 +37,26 @@
       ]
     },
     "schema": 1,
-    "seq": 1,
+    "seq": 2,
     "studio": {
-      "latest": "0.1.0-alpha.13",
+      "latest": "0.1.0-alpha.14",
       "releases": [
         {
-          "version": "0.1.0-alpha.13",
-          "path": "studio/0.1.0-alpha.13/ArcDeckStudio-win64-0.1.0-alpha.13.zip",
-          "bytes": 5917746,
-          "sha256": "9315ce8946f0f1b82ab12b427ed0be7ff5d7e42e87c3191c151442ce50ebe999",
-          "md5": "b876c3840a2ecf746793715ef9a6bce0",
+          "version": "0.1.0-alpha.14",
+          "path": "studio/0.1.0-alpha.14/ArcDeckStudio-win64-0.1.0-alpha.14.zip",
+          "bytes": 5945746,
+          "sha256": "6a2756a3b4bdb09271e4eb552c7a4ae4e91d9b5d0dca866292a3284463ddd6ef",
+          "md5": "7a27f98c20dc3c71a9b71c9e0534e1cd",
           "forced": false,
           "changelog": [
-            "新增在线固件自动更新（免手动拖 UF2）与上位机原子自更新",
-            "双源容灾（update.baka.moe + GitHub）与 Ed25519 离线签名校验"
+            "修复全部 5 项 P1 与 9 项 P2 审查问题",
+            "固件升级至 v0.2.1（修复 ITO 禁用区重新启用基线恢复）",
+            "优化 PRIME A 区延迟保存校验、在线降级备份匹配与更新中断恢复",
+            "检查更新改为独立异步线程不卡设备心跳"
           ]
         }
       ]
     }
   },
-  "sig": "+B8F3AMgfp30VQS/y9mxZMyxhhu19E2jWpjtADAlUcM746pkPrEKjMf+MecXnsKas8ctW8AyI1iNQ16unXsGDA=="
+  "sig": "jkq70oMVhibREThg/Kg2iHFYKT1r/WlMWOd9+g/8+2qqnL/m1ZNanw0qHcoJZKnyaet93pz0PIQU/JkYzTx6DA=="
 }
