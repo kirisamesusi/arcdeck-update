@@ -1,12 +1,26 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-14T00:14:41Z",
+    "expires": "2027-12-14T01:53:19Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.1",
+          "version": "0.2.2",
           "recommended": true,
+          "path": "firmware/curva-zero/0.2.2/arcdeck-curva-zero-v1-0.2.2.uf2",
+          "bytes": 180224,
+          "sha256": "a2d3786c004997429ee8d12213ce7dc2ab81cca8377d0e6391395c6c5d279eaf",
+          "md5": "ba0468b0e752913ff68eaa85fea19808",
+          "minStudioVersion": "0.1.0-alpha.15",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.2",
+          "changelog": [
+            "ITO 稳星算法与 300Hz 实时推流、65535 独立禁用区及 A 区触摸延迟"
+          ]
+        },
+        {
+          "version": "0.2.1",
+          "recommended": false,
           "path": "firmware/curva-zero/0.2.1/arcdeck-curva-zero-v1-0.2.1.uf2",
           "bytes": 174080,
           "sha256": "b566e0010db27c419756972612e9c17fd76805768e36c4be2a3146ce840b71c6",
@@ -21,8 +35,22 @@
       ],
       "prime-keys": [
         {
-          "version": "0.2.1",
+          "version": "0.2.2",
           "recommended": true,
+          "path": "firmware/prime-keys/0.2.2/arcdeck-prime-keys-v1-0.2.2.uf2",
+          "bytes": 123392,
+          "sha256": "418845a062f4289ebff46f666c7f43d78c0b0ecc9c7ace4a0430c3f57f2d5f69",
+          "md5": "548bda4216eec985a867b5bbdb9aca90",
+          "minStudioVersion": "0.1.0-alpha.15",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.2",
+          "changelog": [
+            "Prime 按键板低延迟固件基线"
+          ]
+        },
+        {
+          "version": "0.2.1",
+          "recommended": false,
           "path": "firmware/prime-keys/0.2.1/arcdeck-prime-keys-v1-0.2.1.uf2",
           "bytes": 122880,
           "sha256": "4c2c40bace946887ff376870be367090f0d6f9d94441031dc756a4552a3f11d1",
@@ -37,26 +65,25 @@
       ]
     },
     "schema": 1,
-    "seq": 4,
+    "seq": 5,
     "studio": {
-      "latest": "0.1.0-alpha.14",
+      "latest": "0.1.0-alpha.15",
       "releases": [
         {
-          "version": "0.1.0-alpha.14",
-          "path": "studio/0.1.0-alpha.14/ArcDeckStudio-Setup-0.1.0-alpha.14.exe",
-          "bytes": 6786068,
-          "sha256": "b83c2d13e458efb469c9daac3fc637796769b69d1935cdd2bdc5786451736e0c",
-          "md5": "7cc0c2d6b547d32e291534f5ff75c298",
+          "version": "0.1.0-alpha.15",
+          "path": "studio/0.1.0-alpha.15/ArcDeckStudio-Setup-0.1.0-alpha.15.exe",
+          "bytes": 6809768,
+          "sha256": "4ea7afb79263da5bbaebf4a3e0c3c7d4fbe53cb5ef3307c259daebd4e3a3a4dc",
+          "md5": "517f359c56a10098eb60719b7aa9a50e",
           "forced": false,
           "changelog": [
-            "新增舞萌实战体检（滑星轨迹画布与毫秒级事件瀑布图）",
-            "新增内嵌 Candy Pop 六标签图文上手手册与故障自查卡",
-            "正式版默认隐藏模拟预览条（连点左上角 Logo 5 次可切换开发模式）",
-            "上线 https://update.baka.moe Candy Pop 官网下载落地页"
+            "合并全部真机实测修理（格式与速率联动保存、12ms 帧节拍、Curva Zero 新排线、换膜重建基线、8+6 按键计数）",
+            "固件 v0.2.2：新增 Curva 稳星两段开机自校准（去孤峰估基 + 未去峰独立复验 + 切灯负载复验）与物理通道级坏区隔离（坏一区其余照常玩）",
+            "升级零漂复位 4 步步骤条、前端四态显示与同版本异哈希发布防呆"
           ]
         }
       ]
     }
   },
-  "sig": "/frN1wV+CPFv6G3Rgp9J6ausB5UxyTBPBc+mhcWZ3Q5F1mlAiZdi0WB1drskBgiNgBeODnml9QRTR4JTQ+PFDQ=="
+  "sig": "1wP5NTxUlxMqSjmLgGfnH/2R/BDvOj1vM/9Wn6khLdtKpDTFAnYO98JZJT9dLgRGbBAuVY1tbUQ+1XDimupKAA=="
 }
