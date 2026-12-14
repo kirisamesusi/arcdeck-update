@@ -1,7 +1,7 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-11T13:55:04Z",
+    "expires": "2027-12-14T00:14:41Z",
     "firmware": {
       "curva-zero": [
         {
@@ -37,25 +37,26 @@
       ]
     },
     "schema": 1,
-    "seq": 3,
+    "seq": 4,
     "studio": {
       "latest": "0.1.0-alpha.14",
       "releases": [
         {
           "version": "0.1.0-alpha.14",
           "path": "studio/0.1.0-alpha.14/ArcDeckStudio-Setup-0.1.0-alpha.14.exe",
-          "bytes": 6769698,
-          "sha256": "92dacba990d7b545f49968de5df3580e7d0f42796584790a47fb37f2514c4e50",
-          "md5": "481ec162772956dd5ce53dc49d3c04e8",
+          "bytes": 6786068,
+          "sha256": "b83c2d13e458efb469c9daac3fc637796769b69d1935cdd2bdc5786451736e0c",
+          "md5": "7cc0c2d6b547d32e291534f5ff75c298",
           "forced": false,
           "changelog": [
-            "全新单文件 Inno Setup 安装包（免 UAC、自动桌面快捷方式、支持软件内免点自动静默覆盖更新）",
-            "程序备份保留 1 份最近健康旧版、固件配置备份最多保留最近 5 版",
-            "修复 7 项深度复审边界问题"
+            "新增舞萌实战体检（滑星轨迹画布与毫秒级事件瀑布图）",
+            "新增内嵌 Candy Pop 六标签图文上手手册与故障自查卡",
+            "正式版默认隐藏模拟预览条（连点左上角 Logo 5 次可切换开发模式）",
+            "上线 https://update.baka.moe Candy Pop 官网下载落地页"
           ]
         }
       ]
     }
   },
-  "sig": "IBGvItYIyBdI0FsOf6ZB98DxM8hQ4Y8f0WHXSeH9dcUFSMXWGTtissdvwGMSBcAiaslhMscui4IChrZhPQYGBQ=="
+  "sig": "/frN1wV+CPFv6G3Rgp9J6ausB5UxyTBPBc+mhcWZ3Q5F1mlAiZdi0WB1drskBgiNgBeODnml9QRTR4JTQ+PFDQ=="
 }
