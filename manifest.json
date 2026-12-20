@@ -1,7 +1,7 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-20T04:52:58Z",
+    "expires": "2027-12-20T05:13:16Z",
     "firmware": {
       "curva-zero": [
         {
@@ -97,25 +97,24 @@
       ]
     },
     "schema": 1,
-    "seq": 6,
+    "seq": 7,
     "studio": {
-      "latest": "0.1.0-alpha.16",
+      "latest": "0.1.0-alpha.17",
       "releases": [
         {
-          "version": "0.1.0-alpha.16",
-          "path": "studio/0.1.0-alpha.16/ArcDeckStudio-Setup-0.1.0-alpha.16.exe",
-          "bytes": 6820419,
-          "sha256": "bf188d798b4c83f6e99ec59d905095a569f92bd247c75c9a7ee130c044dbb8f7",
-          "md5": "6bbfbb80f14ebfbe143c0f1ee1a5e9fc",
+          "version": "0.1.0-alpha.17",
+          "path": "studio/0.1.0-alpha.17/ArcDeckStudio-Setup-0.1.0-alpha.17.exe",
+          "bytes": 6819965,
+          "sha256": "cc86c352915f7f92160070e2dacb5ef5d2adca43541e185712b3f393e4429d93",
+          "md5": "4e50d6885764d1cc3467557a922c6c76",
           "forced": false,
           "changelog": [
-            "修复低阈值弱区在校准与零漂时被误判隔离的问题，增加开灯静置与中值去毛刺",
-            "新增弱区优化加成算法（修复增强模式基线吞触、0 延迟共模抵消与防断触迟滞）",
-            "将 ITO 健康移至高级设置底部默认折叠收纳，弱区后台静默增强不弹窗打扰"
+            "修复安装版 Studio 点击在线更新误报「请在便携版目录中使用自更新」的问题",
+            "新增 Inno Setup 安装包静默覆盖更新通道（校验签名后自动走进度条安装并重启，保留便携版 ZIP 兼容）"
           ]
         }
       ]
     }
   },
-  "sig": "wpoAbyLBz/lNcje1sVOIu2ItATbOTqGalkiYZkdD2Vs3v61O/mFM3yRIPR9azDgd92NKoKuuT4SR5OHzB+hzDw=="
+  "sig": "ogts1V8q9tNrbMGCM6LVqsLiTPJP++xXbP6WqUhNx6YB54wxYXOyiHCSKNAnrVHyvTAqHs8tUGt59Kl/UzC/BQ=="
 }
