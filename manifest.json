@@ -1,12 +1,27 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-20T08:55:01Z",
+    "expires": "2027-12-20T12:34:16Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.4",
+          "version": "0.2.5",
           "recommended": true,
+          "path": "firmware/curva-zero/0.2.5/arcdeck-curva-zero-v1-0.2.5.uf2",
+          "bytes": 200192,
+          "sha256": "a31f97745437673574a9ed940abe2013efb585bc7a6861debdaa7232c1689242",
+          "md5": "b3bd86ef55b038eff5742d491912950d",
+          "minStudioVersion": "0.1.0-alpha.20",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.5",
+          "changelog": [
+            "Curva 0.2.5 自动迁移旧 Flash 中的 8 主按键触发极性为高电平有效（带 CVM1 标记，兼容用户后续手动修改），老板子升级无需拔线即可消除光眼反相乱打字",
+            "解除维护态进入被按键卡死锁死的限制，方便异常极性下随时修改配置与刷机"
+          ]
+        },
+        {
+          "version": "0.2.4",
+          "recommended": false,
           "path": "firmware/curva-zero/0.2.4/arcdeck-curva-zero-v1-0.2.4.uf2",
           "bytes": 199680,
           "sha256": "990be764bdf82f7348a98ba36b57637d3c27800df278e8a76d79f1e89840ee9a",
@@ -67,8 +82,23 @@
       ],
       "prime-keys": [
         {
-          "version": "0.2.4",
+          "version": "0.2.5",
           "recommended": true,
+          "path": "firmware/prime-keys/0.2.5/arcdeck-prime-keys-v1-0.2.5.uf2",
+          "bytes": 124928,
+          "sha256": "4b74d03cfe69e6cc071e75cb96793a1503ebf50111407e87c9ceaff4a5517358",
+          "md5": "294a93df18c41d62303662c3d28f3db4",
+          "minStudioVersion": "0.1.0-alpha.20",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.5",
+          "changelog": [
+            "Curva 0.2.5 自动迁移旧 Flash 中的 8 主按键触发极性为高电平有效（带 CVM1 标记，兼容用户后续手动修改），老板子升级无需拔线即可消除光眼反相乱打字",
+            "解除维护态进入被按键卡死锁死的限制，方便异常极性下随时修改配置与刷机"
+          ]
+        },
+        {
+          "version": "0.2.4",
+          "recommended": false,
           "path": "firmware/prime-keys/0.2.4/arcdeck-prime-keys-v1-0.2.4.uf2",
           "bytes": 124928,
           "sha256": "268e5d6d12e73a458fd56587f3f7c46194315f3f698216f0b7c09180a5cdb0d3",
@@ -129,24 +159,24 @@
       ]
     },
     "schema": 1,
-    "seq": 9,
+    "seq": 10,
     "studio": {
-      "latest": "0.1.0-alpha.19",
+      "latest": "0.1.0-alpha.20",
       "releases": [
         {
-          "version": "0.1.0-alpha.19",
-          "path": "studio/0.1.0-alpha.19/ArcDeckStudio-Setup-0.1.0-alpha.19.exe",
-          "bytes": 6824408,
-          "sha256": "deb6b94262061d1a673595463dd54ffad1b61f191ed497762724a1c2ff5d5826",
-          "md5": "8a9f290264bf323e0477860abd8f9372",
+          "version": "0.1.0-alpha.20",
+          "path": "studio/0.1.0-alpha.20/ArcDeckStudio-Setup-0.1.0-alpha.20.exe",
+          "bytes": 6824501,
+          "sha256": "2b8d8a7bee7ddafee744da6e6fe96f331188f418e25f48a21c35311dcae5fb16",
+          "md5": "8b302822463fb9618d8bb5c1040fce5b",
           "forced": false,
           "changelog": [
-            "大幅放宽在线更新的 HTTP 下载超时（单次 5 分钟 / 总时限 10 分钟 / 单次读包 30 秒），避免弱网直连报 WinHTTP 达到总时限",
-            "制品下载新增主备双源自动切换兜底（update.baka.moe 与 GitHub 互备），全程保持 Ed25519 + SHA-256 校验"
+            "Curva 0.2.5 自动迁移旧 Flash 中的 8 主按键触发极性为高电平有效（带 CVM1 标记，兼容用户后续手动修改），老板子升级无需拔线即可消除光眼反相乱打字",
+            "解除维护态进入被按键卡死锁死的限制，方便异常极性下随时修改配置与刷机"
           ]
         }
       ]
     }
   },
-  "sig": "D09rEkTpGRFt0FVfWFTiWRtpT9oQe1s7uClrc5Q1EU8uJIAGPfVoOTMLilMllWx0csMHCLC1LezUw2s4JgoPBQ=="
+  "sig": "W94POcRG5bwiDnUV5SPoSdV9AEcxZ5MlQHV60RqYhqnmquCN8cDuiw2UZ99hknhAh3y+SbaW+xRNhSVJa1YuAQ=="
 }
