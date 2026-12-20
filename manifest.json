@@ -1,12 +1,28 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-20T05:13:16Z",
+    "expires": "2027-12-20T07:59:41Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.3",
+          "version": "0.2.4",
           "recommended": true,
+          "path": "firmware/curva-zero/0.2.4/arcdeck-curva-zero-v1-0.2.4.uf2",
+          "bytes": 199680,
+          "sha256": "990be764bdf82f7348a98ba36b57637d3c27800df278e8a76d79f1e89840ee9a",
+          "md5": "14d98a27713548e7ae1b8e8b81205b28",
+          "minStudioVersion": "0.1.0-alpha.18",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.4",
+          "changelog": [
+            "Curva 8 个主按键默认适配 GP1A173LCS5F 光眼（高电平有效 + 保持内部上拉），支持常驻热插拔在位检测（游戏及 HID 长按不误判拔出）",
+            "A1~A8 虚线内外圈物理分离独立亮灯，按键与触摸互不遮挡，未接主按键自动隐藏虚线",
+            "6 个功能键保持默认常驻可用，随时支持修改键位映射"
+          ]
+        },
+        {
+          "version": "0.2.3",
+          "recommended": false,
           "path": "firmware/curva-zero/0.2.3/arcdeck-curva-zero-v1-0.2.3.uf2",
           "bytes": 194048,
           "sha256": "6bb5440820821ccdef0e4922426cf773a524ebfa59b9f3db629012fb589309ea",
@@ -51,8 +67,24 @@
       ],
       "prime-keys": [
         {
-          "version": "0.2.3",
+          "version": "0.2.4",
           "recommended": true,
+          "path": "firmware/prime-keys/0.2.4/arcdeck-prime-keys-v1-0.2.4.uf2",
+          "bytes": 124928,
+          "sha256": "268e5d6d12e73a458fd56587f3f7c46194315f3f698216f0b7c09180a5cdb0d3",
+          "md5": "1772638381bfca7e4a23ee57384ec0bc",
+          "minStudioVersion": "0.1.0-alpha.18",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.4",
+          "changelog": [
+            "Curva 8 个主按键默认适配 GP1A173LCS5F 光眼（高电平有效 + 保持内部上拉），支持常驻热插拔在位检测（游戏及 HID 长按不误判拔出）",
+            "A1~A8 虚线内外圈物理分离独立亮灯，按键与触摸互不遮挡，未接主按键自动隐藏虚线",
+            "6 个功能键保持默认常驻可用，随时支持修改键位映射"
+          ]
+        },
+        {
+          "version": "0.2.3",
+          "recommended": false,
           "path": "firmware/prime-keys/0.2.3/arcdeck-prime-keys-v1-0.2.3.uf2",
           "bytes": 123392,
           "sha256": "ed294647aedf68c27f33685d4710bf9fbf4fb47055e29fce2cff6d0c33197b41",
@@ -97,24 +129,25 @@
       ]
     },
     "schema": 1,
-    "seq": 7,
+    "seq": 8,
     "studio": {
-      "latest": "0.1.0-alpha.17",
+      "latest": "0.1.0-alpha.18",
       "releases": [
         {
-          "version": "0.1.0-alpha.17",
-          "path": "studio/0.1.0-alpha.17/ArcDeckStudio-Setup-0.1.0-alpha.17.exe",
-          "bytes": 6819965,
-          "sha256": "cc86c352915f7f92160070e2dacb5ef5d2adca43541e185712b3f393e4429d93",
-          "md5": "4e50d6885764d1cc3467557a922c6c76",
+          "version": "0.1.0-alpha.18",
+          "path": "studio/0.1.0-alpha.18/ArcDeckStudio-Setup-0.1.0-alpha.18.exe",
+          "bytes": 6825466,
+          "sha256": "e5cb41e4e87b1547d2f82647e3b5d946197b7d8cb06c5c3061fa2c6b11581ab6",
+          "md5": "170e41216c758ecddf12c2a965c2f32d",
           "forced": false,
           "changelog": [
-            "修复安装版 Studio 点击在线更新误报「请在便携版目录中使用自更新」的问题",
-            "新增 Inno Setup 安装包静默覆盖更新通道（校验签名后自动走进度条安装并重启，保留便携版 ZIP 兼容）"
+            "Curva 8 个主按键默认适配 GP1A173LCS5F 光眼（高电平有效 + 保持内部上拉），支持常驻热插拔在位检测（游戏及 HID 长按不误判拔出）",
+            "A1~A8 虚线内外圈物理分离独立亮灯，按键与触摸互不遮挡，未接主按键自动隐藏虚线",
+            "6 个功能键保持默认常驻可用，随时支持修改键位映射"
           ]
         }
       ]
     }
   },
-  "sig": "ogts1V8q9tNrbMGCM6LVqsLiTPJP++xXbP6WqUhNx6YB54wxYXOyiHCSKNAnrVHyvTAqHs8tUGt59Kl/UzC/BQ=="
+  "sig": "2zDfuvh2PArHLeZ2SPYXLIkn9TZTaV7WuSsRht0RIue3qym75MCfndkdW6bWOh/4Z7nonK5TQhzcNf5b3T+2Cw=="
 }
