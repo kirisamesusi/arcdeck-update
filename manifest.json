@@ -1,12 +1,27 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-20T12:34:16Z",
+    "expires": "2027-12-20T13:45:42Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.5",
+          "version": "0.2.6",
           "recommended": true,
+          "path": "firmware/curva-zero/0.2.6/arcdeck-curva-zero-v1-0.2.6.uf2",
+          "bytes": 200192,
+          "sha256": "2ed67090c2a16c45e6be113c62fde1c350f47887252a50481922657bea9bd415",
+          "md5": "9db7c5394b23d15fffe4e6a05b714dad",
+          "minStudioVersion": "0.1.0-alpha.21",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.6",
+          "changelog": [
+            "修复普通串口 COM 触摸/灯光模式进游戏后 USB 键盘按键（qwedcxza）被误静音导致无反应的问题：仅在检测到专用按键 IO 协议心跳时才静音键盘",
+            "包含 0.2.5 旧 Flash 极性自动迁移与维护态防锁死修复"
+          ]
+        },
+        {
+          "version": "0.2.5",
+          "recommended": false,
           "path": "firmware/curva-zero/0.2.5/arcdeck-curva-zero-v1-0.2.5.uf2",
           "bytes": 200192,
           "sha256": "a31f97745437673574a9ed940abe2013efb585bc7a6861debdaa7232c1689242",
@@ -82,8 +97,23 @@
       ],
       "prime-keys": [
         {
-          "version": "0.2.5",
+          "version": "0.2.6",
           "recommended": true,
+          "path": "firmware/prime-keys/0.2.6/arcdeck-prime-keys-v1-0.2.6.uf2",
+          "bytes": 124416,
+          "sha256": "c0d02047b86d601485acf4d263e26276d4804bfd18412f1ec193447da5109ed9",
+          "md5": "a5a23fe3f7b172aed59a3e8e766f9ada",
+          "minStudioVersion": "0.1.0-alpha.21",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.6",
+          "changelog": [
+            "修复普通串口 COM 触摸/灯光模式进游戏后 USB 键盘按键（qwedcxza）被误静音导致无反应的问题：仅在检测到专用按键 IO 协议心跳时才静音键盘",
+            "包含 0.2.5 旧 Flash 极性自动迁移与维护态防锁死修复"
+          ]
+        },
+        {
+          "version": "0.2.5",
+          "recommended": false,
           "path": "firmware/prime-keys/0.2.5/arcdeck-prime-keys-v1-0.2.5.uf2",
           "bytes": 124928,
           "sha256": "4b74d03cfe69e6cc071e75cb96793a1503ebf50111407e87c9ceaff4a5517358",
@@ -159,24 +189,24 @@
       ]
     },
     "schema": 1,
-    "seq": 10,
+    "seq": 11,
     "studio": {
-      "latest": "0.1.0-alpha.20",
+      "latest": "0.1.0-alpha.21",
       "releases": [
         {
-          "version": "0.1.0-alpha.20",
-          "path": "studio/0.1.0-alpha.20/ArcDeckStudio-Setup-0.1.0-alpha.20.exe",
-          "bytes": 6824501,
-          "sha256": "2b8d8a7bee7ddafee744da6e6fe96f331188f418e25f48a21c35311dcae5fb16",
-          "md5": "8b302822463fb9618d8bb5c1040fce5b",
+          "version": "0.1.0-alpha.21",
+          "path": "studio/0.1.0-alpha.21/ArcDeckStudio-Setup-0.1.0-alpha.21.exe",
+          "bytes": 6825018,
+          "sha256": "88875e36e76be08fa946fc0e64fbbb51b59aa19a30ff01ebaf611128cf3645f6",
+          "md5": "81d1ff682d88a8adc00e7cf96fa46338",
           "forced": false,
           "changelog": [
-            "Curva 0.2.5 自动迁移旧 Flash 中的 8 主按键触发极性为高电平有效（带 CVM1 标记，兼容用户后续手动修改），老板子升级无需拔线即可消除光眼反相乱打字",
-            "解除维护态进入被按键卡死锁死的限制，方便异常极性下随时修改配置与刷机"
+            "修复普通串口 COM 触摸/灯光模式进游戏后 USB 键盘按键（qwedcxza）被误静音导致无反应的问题：仅在检测到专用按键 IO 协议心跳时才静音键盘",
+            "包含 0.2.5 旧 Flash 极性自动迁移与维护态防锁死修复"
           ]
         }
       ]
     }
   },
-  "sig": "W94POcRG5bwiDnUV5SPoSdV9AEcxZ5MlQHV60RqYhqnmquCN8cDuiw2UZ99hknhAh3y+SbaW+xRNhSVJa1YuAQ=="
+  "sig": "nWStW+bwFAyQ5XQq6WPNRSWdkTLPxI7fBC80Skbl6V785U9NOzc3z4c3KwdJXYPybjGW+RDeAVpEGLCZdYhsAA=="
 }
