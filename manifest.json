@@ -1,12 +1,28 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-14T01:53:19Z",
+    "expires": "2027-12-20T04:52:58Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.2",
+          "version": "0.2.3",
           "recommended": true,
+          "path": "firmware/curva-zero/0.2.3/arcdeck-curva-zero-v1-0.2.3.uf2",
+          "bytes": 194048,
+          "sha256": "6bb5440820821ccdef0e4922426cf773a524ebfa59b9f3db629012fb589309ea",
+          "md5": "29db951e67e9bfa446b153c84ac69670",
+          "minStudioVersion": "0.1.0-alpha.16",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.3",
+          "changelog": [
+            "修复低阈值弱区在校准与零漂时被误判隔离的问题，增加开灯静置与中值去毛刺",
+            "新增弱区优化加成算法（修复增强模式基线吞触、0 延迟共模抵消与防断触迟滞）",
+            "将 ITO 健康移至高级设置底部默认折叠收纳，弱区后台静默增强不弹窗打扰"
+          ]
+        },
+        {
+          "version": "0.2.2",
+          "recommended": false,
           "path": "firmware/curva-zero/0.2.2/arcdeck-curva-zero-v1-0.2.2.uf2",
           "bytes": 180224,
           "sha256": "a2d3786c004997429ee8d12213ce7dc2ab81cca8377d0e6391395c6c5d279eaf",
@@ -35,8 +51,24 @@
       ],
       "prime-keys": [
         {
-          "version": "0.2.2",
+          "version": "0.2.3",
           "recommended": true,
+          "path": "firmware/prime-keys/0.2.3/arcdeck-prime-keys-v1-0.2.3.uf2",
+          "bytes": 123392,
+          "sha256": "ed294647aedf68c27f33685d4710bf9fbf4fb47055e29fce2cff6d0c33197b41",
+          "md5": "37c7fe3bddd2333f38ab9eb9dc776ac5",
+          "minStudioVersion": "0.1.0-alpha.16",
+          "minProtocol": 1,
+          "minDowngradeVersion": "0.2.3",
+          "changelog": [
+            "修复低阈值弱区在校准与零漂时被误判隔离的问题，增加开灯静置与中值去毛刺",
+            "新增弱区优化加成算法（修复增强模式基线吞触、0 延迟共模抵消与防断触迟滞）",
+            "将 ITO 健康移至高级设置底部默认折叠收纳，弱区后台静默增强不弹窗打扰"
+          ]
+        },
+        {
+          "version": "0.2.2",
+          "recommended": false,
           "path": "firmware/prime-keys/0.2.2/arcdeck-prime-keys-v1-0.2.2.uf2",
           "bytes": 123392,
           "sha256": "418845a062f4289ebff46f666c7f43d78c0b0ecc9c7ace4a0430c3f57f2d5f69",
@@ -65,25 +97,25 @@
       ]
     },
     "schema": 1,
-    "seq": 5,
+    "seq": 6,
     "studio": {
-      "latest": "0.1.0-alpha.15",
+      "latest": "0.1.0-alpha.16",
       "releases": [
         {
-          "version": "0.1.0-alpha.15",
-          "path": "studio/0.1.0-alpha.15/ArcDeckStudio-Setup-0.1.0-alpha.15.exe",
-          "bytes": 6809768,
-          "sha256": "4ea7afb79263da5bbaebf4a3e0c3c7d4fbe53cb5ef3307c259daebd4e3a3a4dc",
-          "md5": "517f359c56a10098eb60719b7aa9a50e",
+          "version": "0.1.0-alpha.16",
+          "path": "studio/0.1.0-alpha.16/ArcDeckStudio-Setup-0.1.0-alpha.16.exe",
+          "bytes": 6820419,
+          "sha256": "bf188d798b4c83f6e99ec59d905095a569f92bd247c75c9a7ee130c044dbb8f7",
+          "md5": "6bbfbb80f14ebfbe143c0f1ee1a5e9fc",
           "forced": false,
           "changelog": [
-            "合并全部真机实测修理（格式与速率联动保存、12ms 帧节拍、Curva Zero 新排线、换膜重建基线、8+6 按键计数）",
-            "固件 v0.2.2：新增 Curva 稳星两段开机自校准（去孤峰估基 + 未去峰独立复验 + 切灯负载复验）与物理通道级坏区隔离（坏一区其余照常玩）",
-            "升级零漂复位 4 步步骤条、前端四态显示与同版本异哈希发布防呆"
+            "修复低阈值弱区在校准与零漂时被误判隔离的问题，增加开灯静置与中值去毛刺",
+            "新增弱区优化加成算法（修复增强模式基线吞触、0 延迟共模抵消与防断触迟滞）",
+            "将 ITO 健康移至高级设置底部默认折叠收纳，弱区后台静默增强不弹窗打扰"
           ]
         }
       ]
     }
   },
-  "sig": "1wP5NTxUlxMqSjmLgGfnH/2R/BDvOj1vM/9Wn6khLdtKpDTFAnYO98JZJT9dLgRGbBAuVY1tbUQ+1XDimupKAA=="
+  "sig": "wpoAbyLBz/lNcje1sVOIu2ItATbOTqGalkiYZkdD2Vs3v61O/mFM3yRIPR9azDgd92NKoKuuT4SR5OHzB+hzDw=="
 }
