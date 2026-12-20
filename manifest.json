@@ -1,7 +1,7 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-20T07:59:41Z",
+    "expires": "2027-12-20T08:55:01Z",
     "firmware": {
       "curva-zero": [
         {
@@ -129,25 +129,24 @@
       ]
     },
     "schema": 1,
-    "seq": 8,
+    "seq": 9,
     "studio": {
-      "latest": "0.1.0-alpha.18",
+      "latest": "0.1.0-alpha.19",
       "releases": [
         {
-          "version": "0.1.0-alpha.18",
-          "path": "studio/0.1.0-alpha.18/ArcDeckStudio-Setup-0.1.0-alpha.18.exe",
-          "bytes": 6825466,
-          "sha256": "e5cb41e4e87b1547d2f82647e3b5d946197b7d8cb06c5c3061fa2c6b11581ab6",
-          "md5": "170e41216c758ecddf12c2a965c2f32d",
+          "version": "0.1.0-alpha.19",
+          "path": "studio/0.1.0-alpha.19/ArcDeckStudio-Setup-0.1.0-alpha.19.exe",
+          "bytes": 6824408,
+          "sha256": "deb6b94262061d1a673595463dd54ffad1b61f191ed497762724a1c2ff5d5826",
+          "md5": "8a9f290264bf323e0477860abd8f9372",
           "forced": false,
           "changelog": [
-            "Curva 8 个主按键默认适配 GP1A173LCS5F 光眼（高电平有效 + 保持内部上拉），支持常驻热插拔在位检测（游戏及 HID 长按不误判拔出）",
-            "A1~A8 虚线内外圈物理分离独立亮灯，按键与触摸互不遮挡，未接主按键自动隐藏虚线",
-            "6 个功能键保持默认常驻可用，随时支持修改键位映射"
+            "大幅放宽在线更新的 HTTP 下载超时（单次 5 分钟 / 总时限 10 分钟 / 单次读包 30 秒），避免弱网直连报 WinHTTP 达到总时限",
+            "制品下载新增主备双源自动切换兜底（update.baka.moe 与 GitHub 互备），全程保持 Ed25519 + SHA-256 校验"
           ]
         }
       ]
     }
   },
-  "sig": "2zDfuvh2PArHLeZ2SPYXLIkn9TZTaV7WuSsRht0RIue3qym75MCfndkdW6bWOh/4Z7nonK5TQhzcNf5b3T+2Cw=="
+  "sig": "D09rEkTpGRFt0FVfWFTiWRtpT9oQe1s7uClrc5Q1EU8uJIAGPfVoOTMLilMllWx0csMHCLC1LezUw2s4JgoPBQ=="
 }
