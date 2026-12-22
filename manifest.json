@@ -1,19 +1,36 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-20T13:45:42Z",
+    "expires": "2027-12-22T12:30:21Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.6",
+          "version": "0.2.7",
           "recommended": true,
+          "path": "firmware/curva-zero/0.2.7/arcdeck-curva-zero-v1-0.2.7.uf2",
+          "bytes": 200192,
+          "sha256": "f5a507ad301423015877faca3f961f1d57510f2d8a2b65b6a229971ea269fdf9",
+          "md5": "5f80a6f9555122938a58555f551afac4",
+          "minStudioVersion": "0.1.0-alpha.22",
+          "minProtocol": 1,
+          "changelog": [
+            "修复固件在线可逆降级（默认允许回退前 2 个版本，锁定 ≥0.2.5 底线并下架旧版历史固件）",
+            "新增在线刷固件、断开连接与关闭 Studio 窗口前的未保存改动明细提示（精确列出改动模块，可选先保存/放弃/取消）",
+            "光眼空闲热拔出时间放宽至 5 秒，降低挂后台纯键盘长按误判风险",
+            "优化海外双源下载超时预算（主备源各 300 秒独立预算，哈希校验失败自动切备源重试）"
+          ],
+          "minDowngradeVersion": "0.2.5"
+        },
+        {
+          "version": "0.2.6",
+          "recommended": false,
           "path": "firmware/curva-zero/0.2.6/arcdeck-curva-zero-v1-0.2.6.uf2",
           "bytes": 200192,
           "sha256": "2ed67090c2a16c45e6be113c62fde1c350f47887252a50481922657bea9bd415",
           "md5": "9db7c5394b23d15fffe4e6a05b714dad",
           "minStudioVersion": "0.1.0-alpha.21",
           "minProtocol": 1,
-          "minDowngradeVersion": "0.2.6",
+          "minDowngradeVersion": "0.2.5",
           "changelog": [
             "修复普通串口 COM 触摸/灯光模式进游戏后 USB 键盘按键（qwedcxza）被误静音导致无反应的问题：仅在检测到专用按键 IO 协议心跳时才静音键盘",
             "包含 0.2.5 旧 Flash 极性自动迁移与维护态防锁死修复"
@@ -33,79 +50,36 @@
             "Curva 0.2.5 自动迁移旧 Flash 中的 8 主按键触发极性为高电平有效（带 CVM1 标记，兼容用户后续手动修改），老板子升级无需拔线即可消除光眼反相乱打字",
             "解除维护态进入被按键卡死锁死的限制，方便异常极性下随时修改配置与刷机"
           ]
-        },
-        {
-          "version": "0.2.4",
-          "recommended": false,
-          "path": "firmware/curva-zero/0.2.4/arcdeck-curva-zero-v1-0.2.4.uf2",
-          "bytes": 199680,
-          "sha256": "990be764bdf82f7348a98ba36b57637d3c27800df278e8a76d79f1e89840ee9a",
-          "md5": "14d98a27713548e7ae1b8e8b81205b28",
-          "minStudioVersion": "0.1.0-alpha.18",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.4",
-          "changelog": [
-            "Curva 8 个主按键默认适配 GP1A173LCS5F 光眼（高电平有效 + 保持内部上拉），支持常驻热插拔在位检测（游戏及 HID 长按不误判拔出）",
-            "A1~A8 虚线内外圈物理分离独立亮灯，按键与触摸互不遮挡，未接主按键自动隐藏虚线",
-            "6 个功能键保持默认常驻可用，随时支持修改键位映射"
-          ]
-        },
-        {
-          "version": "0.2.3",
-          "recommended": false,
-          "path": "firmware/curva-zero/0.2.3/arcdeck-curva-zero-v1-0.2.3.uf2",
-          "bytes": 194048,
-          "sha256": "6bb5440820821ccdef0e4922426cf773a524ebfa59b9f3db629012fb589309ea",
-          "md5": "29db951e67e9bfa446b153c84ac69670",
-          "minStudioVersion": "0.1.0-alpha.16",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.3",
-          "changelog": [
-            "修复低阈值弱区在校准与零漂时被误判隔离的问题，增加开灯静置与中值去毛刺",
-            "新增弱区优化加成算法（修复增强模式基线吞触、0 延迟共模抵消与防断触迟滞）",
-            "将 ITO 健康移至高级设置底部默认折叠收纳，弱区后台静默增强不弹窗打扰"
-          ]
-        },
-        {
-          "version": "0.2.2",
-          "recommended": false,
-          "path": "firmware/curva-zero/0.2.2/arcdeck-curva-zero-v1-0.2.2.uf2",
-          "bytes": 180224,
-          "sha256": "a2d3786c004997429ee8d12213ce7dc2ab81cca8377d0e6391395c6c5d279eaf",
-          "md5": "ba0468b0e752913ff68eaa85fea19808",
-          "minStudioVersion": "0.1.0-alpha.15",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.2",
-          "changelog": [
-            "ITO 稳星算法与 300Hz 实时推流、65535 独立禁用区及 A 区触摸延迟"
-          ]
-        },
-        {
-          "version": "0.2.1",
-          "recommended": false,
-          "path": "firmware/curva-zero/0.2.1/arcdeck-curva-zero-v1-0.2.1.uf2",
-          "bytes": 174080,
-          "sha256": "b566e0010db27c419756972612e9c17fd76805768e36c4be2a3146ce840b71c6",
-          "md5": "4da3ae6e7d6b7b80c2bbb2dfac9df7c5",
-          "minStudioVersion": "0.1.0-alpha.14",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.1",
-          "changelog": [
-            "ITO 稳星算法与 300Hz 实时推流、65535 独立禁用区及 A 区触摸延迟"
-          ]
         }
       ],
       "prime-keys": [
         {
-          "version": "0.2.6",
+          "version": "0.2.7",
           "recommended": true,
+          "path": "firmware/prime-keys/0.2.7/arcdeck-prime-keys-v1-0.2.7.uf2",
+          "bytes": 124928,
+          "sha256": "2880f39e5c0785cf6b630f6a2a9fd5f4ef32c7bd863771941bdadecff83c67a8",
+          "md5": "64f1be12bb7315f9036d0448cd7febc0",
+          "minStudioVersion": "0.1.0-alpha.22",
+          "minProtocol": 1,
+          "changelog": [
+            "修复固件在线可逆降级（默认允许回退前 2 个版本，锁定 ≥0.2.5 底线并下架旧版历史固件）",
+            "新增在线刷固件、断开连接与关闭 Studio 窗口前的未保存改动明细提示（精确列出改动模块，可选先保存/放弃/取消）",
+            "光眼空闲热拔出时间放宽至 5 秒，降低挂后台纯键盘长按误判风险",
+            "优化海外双源下载超时预算（主备源各 300 秒独立预算，哈希校验失败自动切备源重试）"
+          ],
+          "minDowngradeVersion": "0.2.5"
+        },
+        {
+          "version": "0.2.6",
+          "recommended": false,
           "path": "firmware/prime-keys/0.2.6/arcdeck-prime-keys-v1-0.2.6.uf2",
           "bytes": 124416,
           "sha256": "c0d02047b86d601485acf4d263e26276d4804bfd18412f1ec193447da5109ed9",
           "md5": "a5a23fe3f7b172aed59a3e8e766f9ada",
           "minStudioVersion": "0.1.0-alpha.21",
           "minProtocol": 1,
-          "minDowngradeVersion": "0.2.6",
+          "minDowngradeVersion": "0.2.5",
           "changelog": [
             "修复普通串口 COM 触摸/灯光模式进游戏后 USB 键盘按键（qwedcxza）被误静音导致无反应的问题：仅在检测到专用按键 IO 协议心跳时才静音键盘",
             "包含 0.2.5 旧 Flash 极性自动迁移与维护态防锁死修复"
@@ -125,88 +99,30 @@
             "Curva 0.2.5 自动迁移旧 Flash 中的 8 主按键触发极性为高电平有效（带 CVM1 标记，兼容用户后续手动修改），老板子升级无需拔线即可消除光眼反相乱打字",
             "解除维护态进入被按键卡死锁死的限制，方便异常极性下随时修改配置与刷机"
           ]
-        },
-        {
-          "version": "0.2.4",
-          "recommended": false,
-          "path": "firmware/prime-keys/0.2.4/arcdeck-prime-keys-v1-0.2.4.uf2",
-          "bytes": 124928,
-          "sha256": "268e5d6d12e73a458fd56587f3f7c46194315f3f698216f0b7c09180a5cdb0d3",
-          "md5": "1772638381bfca7e4a23ee57384ec0bc",
-          "minStudioVersion": "0.1.0-alpha.18",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.4",
-          "changelog": [
-            "Curva 8 个主按键默认适配 GP1A173LCS5F 光眼（高电平有效 + 保持内部上拉），支持常驻热插拔在位检测（游戏及 HID 长按不误判拔出）",
-            "A1~A8 虚线内外圈物理分离独立亮灯，按键与触摸互不遮挡，未接主按键自动隐藏虚线",
-            "6 个功能键保持默认常驻可用，随时支持修改键位映射"
-          ]
-        },
-        {
-          "version": "0.2.3",
-          "recommended": false,
-          "path": "firmware/prime-keys/0.2.3/arcdeck-prime-keys-v1-0.2.3.uf2",
-          "bytes": 123392,
-          "sha256": "ed294647aedf68c27f33685d4710bf9fbf4fb47055e29fce2cff6d0c33197b41",
-          "md5": "37c7fe3bddd2333f38ab9eb9dc776ac5",
-          "minStudioVersion": "0.1.0-alpha.16",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.3",
-          "changelog": [
-            "修复低阈值弱区在校准与零漂时被误判隔离的问题，增加开灯静置与中值去毛刺",
-            "新增弱区优化加成算法（修复增强模式基线吞触、0 延迟共模抵消与防断触迟滞）",
-            "将 ITO 健康移至高级设置底部默认折叠收纳，弱区后台静默增强不弹窗打扰"
-          ]
-        },
-        {
-          "version": "0.2.2",
-          "recommended": false,
-          "path": "firmware/prime-keys/0.2.2/arcdeck-prime-keys-v1-0.2.2.uf2",
-          "bytes": 123392,
-          "sha256": "418845a062f4289ebff46f666c7f43d78c0b0ecc9c7ace4a0430c3f57f2d5f69",
-          "md5": "548bda4216eec985a867b5bbdb9aca90",
-          "minStudioVersion": "0.1.0-alpha.15",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.2",
-          "changelog": [
-            "Prime 按键板低延迟固件基线"
-          ]
-        },
-        {
-          "version": "0.2.1",
-          "recommended": false,
-          "path": "firmware/prime-keys/0.2.1/arcdeck-prime-keys-v1-0.2.1.uf2",
-          "bytes": 122880,
-          "sha256": "4c2c40bace946887ff376870be367090f0d6f9d94441031dc756a4552a3f11d1",
-          "md5": "81c6949adad2b398995cd8a5779da904",
-          "minStudioVersion": "0.1.0-alpha.14",
-          "minProtocol": 1,
-          "minDowngradeVersion": "0.2.1",
-          "changelog": [
-            "Prime 按键板低延迟固件基线"
-          ]
         }
       ]
     },
     "schema": 1,
-    "seq": 11,
+    "seq": 12,
     "studio": {
-      "latest": "0.1.0-alpha.21",
+      "latest": "0.1.0-alpha.22",
       "releases": [
         {
-          "version": "0.1.0-alpha.21",
-          "path": "studio/0.1.0-alpha.21/ArcDeckStudio-Setup-0.1.0-alpha.21.exe",
-          "bytes": 6825018,
-          "sha256": "88875e36e76be08fa946fc0e64fbbb51b59aa19a30ff01ebaf611128cf3645f6",
-          "md5": "81d1ff682d88a8adc00e7cf96fa46338",
+          "version": "0.1.0-alpha.22",
+          "path": "studio/0.1.0-alpha.22/ArcDeckStudio-Setup-0.1.0-alpha.22.exe",
+          "bytes": 6839013,
+          "sha256": "f51775342660aae5f01d1def8620acdca8631debd982bb7f80dc411979afb138",
+          "md5": "1a6f650dc970fd617b009d628b9a8e64",
           "forced": false,
           "changelog": [
-            "修复普通串口 COM 触摸/灯光模式进游戏后 USB 键盘按键（qwedcxza）被误静音导致无反应的问题：仅在检测到专用按键 IO 协议心跳时才静音键盘",
-            "包含 0.2.5 旧 Flash 极性自动迁移与维护态防锁死修复"
+            "修复固件在线可逆降级（默认允许回退前 2 个版本，锁定 ≥0.2.5 底线并下架旧版历史固件）",
+            "新增在线刷固件、断开连接与关闭 Studio 窗口前的未保存改动明细提示（精确列出改动模块，可选先保存/放弃/取消）",
+            "光眼空闲热拔出时间放宽至 5 秒，降低挂后台纯键盘长按误判风险",
+            "优化海外双源下载超时预算（主备源各 300 秒独立预算，哈希校验失败自动切备源重试）"
           ]
         }
       ]
     }
   },
-  "sig": "nWStW+bwFAyQ5XQq6WPNRSWdkTLPxI7fBC80Skbl6V785U9NOzc3z4c3KwdJXYPybjGW+RDeAVpEGLCZdYhsAA=="
+  "sig": "WTAL0HErVcl5O0DyYCT0wXDTKzqlDJJlCNsiIhwX/TX934sX/9D2RcdG+ok6s47to/wtDi8IIiWQafwc0CUPDg=="
 }
