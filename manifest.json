@@ -1,12 +1,28 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-22T12:30:21Z",
+    "expires": "2027-12-24T05:01:47Z",
     "firmware": {
       "curva-zero": [
         {
-          "version": "0.2.7",
+          "version": "0.2.8",
           "recommended": true,
+          "path": "firmware/curva-zero/0.2.8/arcdeck-curva-zero-v1-0.2.8.uf2",
+          "bytes": 203264,
+          "sha256": "517dad346e6e24257ea3adf64a3a89fc03fdab21f62e5b232d7e056a68aaffc2",
+          "md5": "42cc1743dfea94f5467013354b686201",
+          "minStudioVersion": "0.1.0-alpha.23",
+          "minProtocol": 1,
+          "changelog": [
+            "Curva 0.2.8 触摸稳健性升级：单帧无效值宽限与 38ms 短时坏帧保持（不误松 Hold、不清空弱区 CMRR 相关性）、ITO 运行期 16ms 慢帧容差对齐、超长静默断流清零陈旧释放计数防误松",
+            "新增 43 寸 9:16 竖屏机台全屏模式（上屏 230mm + 下圆 Ø522mm 双窗适配、8 键导航、糖果胶囊 UI 与完整未保存提示）",
+            "补充完整项目架构与接手手册 docs/PROJECT_HANDOFF_COMPLETE.md"
+          ],
+          "minDowngradeVersion": "0.2.6"
+        },
+        {
+          "version": "0.2.7",
+          "recommended": false,
           "path": "firmware/curva-zero/0.2.7/arcdeck-curva-zero-v1-0.2.7.uf2",
           "bytes": 200192,
           "sha256": "f5a507ad301423015877faca3f961f1d57510f2d8a2b65b6a229971ea269fdf9",
@@ -54,8 +70,24 @@
       ],
       "prime-keys": [
         {
-          "version": "0.2.7",
+          "version": "0.2.8",
           "recommended": true,
+          "path": "firmware/prime-keys/0.2.8/arcdeck-prime-keys-v1-0.2.8.uf2",
+          "bytes": 124928,
+          "sha256": "5265fd708826a229896fed22dc095f8ac7b7e06bd50f28a496e3f5c3edd21514",
+          "md5": "a136e967835fd98b1e0593b770e8d353",
+          "minStudioVersion": "0.1.0-alpha.23",
+          "minProtocol": 1,
+          "changelog": [
+            "Curva 0.2.8 触摸稳健性升级：单帧无效值宽限与 38ms 短时坏帧保持（不误松 Hold、不清空弱区 CMRR 相关性）、ITO 运行期 16ms 慢帧容差对齐、超长静默断流清零陈旧释放计数防误松",
+            "新增 43 寸 9:16 竖屏机台全屏模式（上屏 230mm + 下圆 Ø522mm 双窗适配、8 键导航、糖果胶囊 UI 与完整未保存提示）",
+            "补充完整项目架构与接手手册 docs/PROJECT_HANDOFF_COMPLETE.md"
+          ],
+          "minDowngradeVersion": "0.2.6"
+        },
+        {
+          "version": "0.2.7",
+          "recommended": false,
           "path": "firmware/prime-keys/0.2.7/arcdeck-prime-keys-v1-0.2.7.uf2",
           "bytes": 124928,
           "sha256": "2880f39e5c0785cf6b630f6a2a9fd5f4ef32c7bd863771941bdadecff83c67a8",
@@ -103,26 +135,25 @@
       ]
     },
     "schema": 1,
-    "seq": 12,
+    "seq": 13,
     "studio": {
-      "latest": "0.1.0-alpha.22",
+      "latest": "0.1.0-alpha.23",
       "releases": [
         {
-          "version": "0.1.0-alpha.22",
-          "path": "studio/0.1.0-alpha.22/ArcDeckStudio-Setup-0.1.0-alpha.22.exe",
-          "bytes": 6839013,
-          "sha256": "f51775342660aae5f01d1def8620acdca8631debd982bb7f80dc411979afb138",
-          "md5": "1a6f650dc970fd617b009d628b9a8e64",
+          "version": "0.1.0-alpha.23",
+          "path": "studio/0.1.0-alpha.23/ArcDeckStudio-Setup-0.1.0-alpha.23.exe",
+          "bytes": 6897612,
+          "sha256": "a68841904a1f833802b9cd3131509a8f85d7bcfb1e485cfa18c12a62d77f0f04",
+          "md5": "46859a5b64d775bf5f5f13e66b63bfc9",
           "forced": false,
           "changelog": [
-            "修复固件在线可逆降级（默认允许回退前 2 个版本，锁定 ≥0.2.5 底线并下架旧版历史固件）",
-            "新增在线刷固件、断开连接与关闭 Studio 窗口前的未保存改动明细提示（精确列出改动模块，可选先保存/放弃/取消）",
-            "光眼空闲热拔出时间放宽至 5 秒，降低挂后台纯键盘长按误判风险",
-            "优化海外双源下载超时预算（主备源各 300 秒独立预算，哈希校验失败自动切备源重试）"
+            "Curva 0.2.8 触摸稳健性升级：单帧无效值宽限与 38ms 短时坏帧保持（不误松 Hold、不清空弱区 CMRR 相关性）、ITO 运行期 16ms 慢帧容差对齐、超长静默断流清零陈旧释放计数防误松",
+            "新增 43 寸 9:16 竖屏机台全屏模式（上屏 230mm + 下圆 Ø522mm 双窗适配、8 键导航、糖果胶囊 UI 与完整未保存提示）",
+            "补充完整项目架构与接手手册 docs/PROJECT_HANDOFF_COMPLETE.md"
           ]
         }
       ]
     }
   },
-  "sig": "WTAL0HErVcl5O0DyYCT0wXDTKzqlDJJlCNsiIhwX/TX934sX/9D2RcdG+ok6s47to/wtDi8IIiWQafwc0CUPDg=="
+  "sig": "8OLyIqArOVmdlyBy8B50QCT1h9DQeTciff/jboUtanD7nUWqWv7niDLqLVq8cU37EVBjSrzmwWMJXffXWvmgAA=="
 }
