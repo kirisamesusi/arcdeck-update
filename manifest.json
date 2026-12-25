@@ -1,7 +1,7 @@
 {
   "keyId": "primary-2026",
   "payload": {
-    "expires": "2027-12-24T05:01:47Z",
+    "expires": "2027-12-25T13:45:06Z",
     "firmware": {
       "curva-zero": [
         {
@@ -14,9 +14,8 @@
           "minStudioVersion": "0.1.0-alpha.23",
           "minProtocol": 1,
           "changelog": [
-            "Curva 0.2.8 触摸稳健性升级：单帧无效值宽限与 38ms 短时坏帧保持（不误松 Hold、不清空弱区 CMRR 相关性）、ITO 运行期 16ms 慢帧容差对齐、超长静默断流清零陈旧释放计数防误松",
-            "新增 43 寸 9:16 竖屏机台全屏模式（上屏 230mm + 下圆 Ø522mm 双窗适配、8 键导航、糖果胶囊 UI 与完整未保存提示）",
-            "补充完整项目架构与接手手册 docs/PROJECT_HANDOFF_COMPLETE.md"
+            "Curva 0.2.8 触摸稳健性升级：单帧无效值宽限与 38ms 短时坏帧保持（不误松 Hold、不清空弱区 CMRR 相关性）",
+            "ITO 运行期 16ms 慢帧容差对齐，超长静默断流清零陈旧释放计数防误松"
           ],
           "minDowngradeVersion": "0.2.6"
         },
@@ -79,9 +78,7 @@
           "minStudioVersion": "0.1.0-alpha.23",
           "minProtocol": 1,
           "changelog": [
-            "Curva 0.2.8 触摸稳健性升级：单帧无效值宽限与 38ms 短时坏帧保持（不误松 Hold、不清空弱区 CMRR 相关性）、ITO 运行期 16ms 慢帧容差对齐、超长静默断流清零陈旧释放计数防误松",
-            "新增 43 寸 9:16 竖屏机台全屏模式（上屏 230mm + 下圆 Ø522mm 双窗适配、8 键导航、糖果胶囊 UI 与完整未保存提示）",
-            "补充完整项目架构与接手手册 docs/PROJECT_HANDOFF_COMPLETE.md"
+            "同步 0.2.8 公共固件基线与按键/灯光稳定维护"
           ],
           "minDowngradeVersion": "0.2.6"
         },
@@ -135,7 +132,7 @@
       ]
     },
     "schema": 1,
-    "seq": 13,
+    "seq": 14,
     "studio": {
       "latest": "0.1.0-alpha.23",
       "releases": [
@@ -147,13 +144,12 @@
           "md5": "46859a5b64d775bf5f5f13e66b63bfc9",
           "forced": false,
           "changelog": [
-            "Curva 0.2.8 触摸稳健性升级：单帧无效值宽限与 38ms 短时坏帧保持（不误松 Hold、不清空弱区 CMRR 相关性）、ITO 运行期 16ms 慢帧容差对齐、超长静默断流清零陈旧释放计数防误松",
-            "新增 43 寸 9:16 竖屏机台全屏模式（上屏 230mm + 下圆 Ø522mm 双窗适配、8 键导航、糖果胶囊 UI 与完整未保存提示）",
-            "补充完整项目架构与接手手册 docs/PROJECT_HANDOFF_COMPLETE.md"
+            "新增 43 寸 9:16 竖屏机台全屏模式（上屏 230mm + 下圆 Ø522mm 双窗适配、8 键导航、糖果胶囊 UI 与未保存改动明细提示）",
+            "配套支持 Curva 0.2.8 触摸稳健性升级固件"
           ]
         }
       ]
     }
   },
-  "sig": "8OLyIqArOVmdlyBy8B50QCT1h9DQeTciff/jboUtanD7nUWqWv7niDLqLVq8cU37EVBjSrzmwWMJXffXWvmgAA=="
+  "sig": "E3XNc1wlVtW0O7cXD36xSfqbTOaCtWnmYbuRnJ0nTjR3YfmrAPE+TknRWNBZKrHF4vSxDrChSiWnwm+JMY5mAg=="
 }
